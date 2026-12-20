@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-20 12:57:27,399 [    INFO] Validating 18 files
+2026-12-20 12:57:37,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:37,751 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:37,861 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:38,209 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:38,251 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:38,258 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:38,632 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:38,634 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-20 12:57:57,043 [    INFO] [1/18] sub-Fig2-25-04/sub-Fig2-25-04_ses-BPAE-bipolar-25 percent_image.nwb: OK
+2026-12-20 12:57:57,434 [    INFO] [2/18] sub-Fig2-0-03/sub-Fig2-0-03_ses-BPAE-bipolar-0 percent_image.nwb: OK
+2026-12-20 12:57:57,591 [    INFO] [3/18] sub-Fig2-0-07/sub-Fig2-0-07_ses-BPAE-bipolar-0 percent_image.nwb: OK
+2026-12-20 12:57:57,600 [    INFO] [4/18] sub-Fig2-50-06/sub-Fig2-50-06_ses-BPAE-bipolar-50 percent_image.nwb: OK
+2026-12-20 12:57:57,719 [    INFO] [5/18] sub-Fig2-100-03/sub-Fig2-100-03_ses-BPAE-bipolar-100 percent_image.nwb: OK
+2026-12-20 12:57:57,850 [    INFO] [6/18] sub-Fig2-25-10/sub-Fig2-25-10_ses-BPAE-bipolar-25 percent_image.nwb: OK
+2026-12-20 12:57:58,199 [    INFO] [7/18] sub-Fig2-50-12/sub-Fig2-50-12_ses-BPAE-bipolar-50 percent_image.nwb: OK
+2026-12-20 12:57:58,218 [    INFO] [8/18] sub-Fig2-100-08/sub-Fig2-100-08_ses-BPAE-bipolar-100 percent_image.nwb: OK
+2026-12-20 12:58:19,686 [    INFO] [9/18] sub-Fig2-75-02/sub-Fig2-75-02_ses-BPAE-bipolar-75 percent_image.nwb: OK
+2026-12-20 12:58:19,922 [    INFO] [10/18] sub-Fig2-0-06/sub-Fig2-0-06_ses-BPAE-bipolar-0 percent_image.nwb: OK
+2026-12-20 12:58:20,409 [    INFO] [11/18] sub-Fig2-75-05/sub-Fig2-75-05_ses-BPAE-bipolar-75 percent_image.nwb: OK
+2026-12-20 12:58:20,422 [    INFO] [12/18] sub-Fig2-100-07/sub-Fig2-100-07_ses-BPAE-bipolar-100 percent_image.nwb: OK
+2026-12-20 12:58:20,835 [    INFO] [13/18] sub-Fig2-50-10/sub-Fig2-50-10_ses-BPAE-bipolar-50 percent_image.nwb: OK
+2026-12-20 12:58:20,889 [    INFO] [14/18] sub-Fig2-50-18/sub-Fig2-50-18_ses-BPAE-bipolar-50 percent_image.nwb: OK
+2026-12-20 12:58:20,969 [    INFO] [15/18] sub-Fig2-25-14/sub-Fig2-25-14_ses-BPAE-bipolar-25 percent_image.nwb: OK
+2026-12-20 12:58:21,199 [    INFO] [16/18] sub-Fig1F/sub-Fig1F_ses-BPAE-staining_image.nwb: OK
+2026-12-20 12:58:41,576 [    INFO] [17/18] sub-Fig2-50-13/sub-Fig2-50-13_ses-BPAE-bipolar-50 percent_image.nwb: OK
+2026-12-20 12:58:42,129 [    INFO] [18/18] sub-Fig2-75-10/sub-Fig2-75-10_ses-BPAE-bipolar-75 percent_image.nwb: OK
+2026-12-20 12:58:43,513 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 18
+By severity:
+  INFO: 18
+By validator:
+  dandi: 18
+By standard:
+  DANDI-LAYOUT: 18
+2026-12-20 12:58:43,513 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.57.25Z-3783.log
+2026-12-20 12:58:44,195 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.20-12.58.44Z-9602.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
